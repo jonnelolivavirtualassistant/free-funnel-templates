@@ -3,6 +3,8 @@
 A bright, candy-colored 3-page sales funnel for coaches, course creators and digital product sellers.
 **It's 100% free.** Use it, change it and use it for clients. No sign-up, no fee.
 
+**Live demo:** [opt-in](https://jonnelolivavirtualassistant.github.io/free-funnel-templates/) · [sales page](https://jonnelolivavirtualassistant.github.io/free-funnel-templates/sales.html) · [thank-you](https://jonnelolivavirtualassistant.github.io/free-funnel-templates/thank-you.html)
+
 It comes in two versions:
 
 | Version | Best for | Where |
